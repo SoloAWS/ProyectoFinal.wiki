@@ -3,6 +3,7 @@
 - [Acta de constitución](Acta_constitucion)
 ***
 - [Semana 02](Semana2)
+> - [EDT Tabulado](EDT_Tabulado)
 ***
 - [Semana 03](Semana3)
 ***
