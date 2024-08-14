@@ -1,6 +1,7 @@
 # Semana 2
 
-### EDT: [ABCalls EDT.pdf](https://github.com/user-attachments/files/16606743/Entregable.ABCalls.EDT.pdf)
+### EDT: [ABCalls EDT.pdf](https://github.com/user-attachments/files/16619470/Entregable.ABCalls.EDT.pdf)
+
 
 
 ### Hoja de trabajo con objetivos, restricciones y requisitos de calidad: [Hoja de Trabajo_Objetivos y Restricciones.pdf](https://github.com/user-attachments/files/16619438/Hoja.de.Trabajo_Objetivos.y.Restricciones.pdf)
