@@ -1,4 +1,4 @@
-# Semana 2
+# Semana 2 - Entregables
 
 ### EDT: [ABCalls EDT.pdf](https://github.com/user-attachments/files/16619470/Entregable.ABCalls.EDT.pdf)
 > EDT Tabulado: [EDT Tabulado](https://github.com/SoloAWS/ProyectoFinal/wiki/EDT_Tabulado)
