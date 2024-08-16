@@ -10,7 +10,6 @@ EDT Tabulado: [EDT Tabulado](https://github.com/SoloAWS/ProyectoFinal/wiki/EDT_T
 ### Backlog de arquitectura: [Backlog Jira](https://soloaws.atlassian.net/jira/software/c/projects/CALLS/boards/2/backlog?epics=visible&issueParent=10054&selectedIssue=CALLS-63)
 
 
-### Estrategia de pruebas:
-[Estrategia-pruebas.pdf](https://github.com/user-attachments/files/16641808/Estrategia-pruebas.pdf)
+### Estrategia de pruebas: [Estrategia de pruebas](https://github.com/user-attachments/files/16641808/Estrategia-pruebas.pdf)
 
 ### Visión de arquitectura:
