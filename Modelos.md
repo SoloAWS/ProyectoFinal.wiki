@@ -2,7 +2,7 @@
 ![image](https://github.com/user-attachments/assets/6805ecd4-4722-4744-abd4-f7558c3ac0ef)
 
 # Modelo de dominio
-![class-diagram](https://github.com/user-attachments/assets/8cc6e82c-b213-4dab-9ef1-a61f4494d6cf)
+![image](https://github.com/user-attachments/assets/6ade418e-c89c-496f-9615-f59093ff3140)
 
 # Modelo de componentes
 ![image](https://github.com/user-attachments/assets/cd3a4bea-f192-4922-a1bb-04487ea746a9)
