@@ -1,0 +1,10 @@
+# Modelo de dominio
+![image](https://github.com/user-attachments/assets/6805ecd4-4722-4744-abd4-f7558c3ac0ef)
+
+# Modelo de contexto
+
+# Modelo de componentes
+![image](https://github.com/user-attachments/assets/cd3a4bea-f192-4922-a1bb-04487ea746a9)
+
+# Modelo de despliegue
+![image](https://github.com/user-attachments/assets/46e821bd-ab72-4767-bccc-af7430aba589)
