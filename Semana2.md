@@ -13,4 +13,4 @@ EDT Tabulado: [EDT Tabulado](https://github.com/SoloAWS/ProyectoFinal/wiki/EDT_T
 ### Estrategia de pruebas: [Estrategia de pruebas](https://github.com/user-attachments/files/16641808/Estrategia-pruebas.pdf)
 
 ### Visión de arquitectura:
-Modelos en alta resolución: [[Modelos](https://github.com/SoloAWS/ProyectoFinal/wiki/Modelos)](Modelos)
+Modelos en alta resolución: [Modelos](https://github.com/SoloAWS/ProyectoFinal/wiki/Modelos)
