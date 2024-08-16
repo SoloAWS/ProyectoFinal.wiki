@@ -4,6 +4,7 @@
 ***
 - [Semana 02](Semana2)
 > - [EDT Tabulado](EDT_Tabulado)
+> - [Modelos](Modelos)
 ***
 - [Semana 03](Semana3)
 ***
