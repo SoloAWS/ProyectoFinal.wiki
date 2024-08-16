@@ -18,6 +18,8 @@
 > [Estrategia de pruebas](https://github.com/user-attachments/files/16641808/Estrategia-pruebas.pdf)
 
 ### 5. Visión de arquitectura:
+> [Visión Arquitectura.pdf](https://github.com/user-attachments/files/16641871/Vision.Arquitectura.pdf)
+
 > Modelos en alta resolución: [Modelos](https://github.com/SoloAWS/ProyectoFinal/wiki/Modelos)
 
 ### 6. Board del proyecto:
