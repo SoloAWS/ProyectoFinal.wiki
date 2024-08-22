@@ -4,7 +4,7 @@
 > []()
 
 ### 2. Historias de usuario: 
-> []()
+> [Backlog Jira](https://soloaws.atlassian.net/jira/software/c/projects/CALLS/boards/2/backlog?epics=visible&issueParent=10027%2C10028%2C10030%2C10033%2C10035%2C10029%2C10031%2C10032%2C10034)
 
 ### 3. Estrategia de pruebas:
 > [Estrategia de pruebas.pdf](https://github.com/user-attachments/files/16641808/Estrategia-pruebas.pdf)
