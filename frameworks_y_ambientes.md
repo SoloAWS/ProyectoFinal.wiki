@@ -5,8 +5,8 @@
 ### Framework para pruebas
 - **Pytest**: Framework de pruebas para Python en el backend.
 - **Playwright**: Para pruebas end-to-end en el frontend web.
-- **JUnit**: Framework de pruebas estándar para Kotlin en Android.
 - **Karma** y **Jasmine**: Para pruebas unitarias en Angular.
+- **JUnit**: Framework de pruebas estándar para Kotlin en Android.
 - **Espresso**: Para pruebas de UI en Android.
 
 ### Framework para el componente web
