@@ -7,11 +7,11 @@
 - **Playwright**: Para pruebas end-to-end en el frontend web.
 - **Karma** y **Jasmine**: Para pruebas unitarias en Angular.
 - **JUnit**: Framework de pruebas estándar para Kotlin en Android.
-- **Espresso**: Para pruebas de UI en Android.
+- **Compose UI Testing**: Para pruebas de UI en Android.
 
 ### Framework para el componente web
 - **Angular**: Framework para desarrollo de aplicaciones web.
-- **NgX-Translate**: Para la internacionalización de la aplicación Angular.
+- **Angular i18n**: Para la internacionalización de la aplicación Angular.
 
 ### Framework para el componente móvil
 - **Kotlin**: Lenguaje oficial para desarrollo de aplicaciones Android.
@@ -26,4 +26,4 @@
   - **Amazon RDS**: Para la base de datos relacional.
   - **Amazon S3**: Para almacenamiento de archivos (audios, imágenes, etc.).
 - **Docker**: Para containerización de servicios.
-- **AWS CloudWatch**: Para monitoreo y logging.
+- **New Relic**: Para monitoreo de aplicaciones, infraestructura y experiencia digital.
