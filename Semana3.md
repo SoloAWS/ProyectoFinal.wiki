@@ -5,6 +5,9 @@
 
 
 ### 2. Historias de usuario: 
+> [Cálculo Velocidad - ABCalls.xlsx](https://github.com/user-attachments/files/16734322/Calculo.Velocidad.-.ABCalls.xlsx)
+
+
 > [HU Estimadas y priorizadas](https://soloaws.atlassian.net/jira/software/c/projects/CALLS/boards/2/backlog?epics=visible&issueParent=10027%2C10028%2C10030%2C10033%2C10035%2C10029%2C10031%2C10032%2C10034&issueType=10006)
 
 > [Backlog de arquitectura](https://soloaws.atlassian.net/jira/software/c/projects/CALLS/boards/2/backlog?epics=visible&issueParent=10054&issueType=10006)
