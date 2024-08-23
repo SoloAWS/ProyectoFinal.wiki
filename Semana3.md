@@ -13,8 +13,6 @@
 
 > [Backlog de arquitectura](https://soloaws.atlassian.net/jira/software/c/projects/CALLS/boards/2/backlog?epics=visible&issueParent=10054&issueType=10006)
 
-> [Features](https://soloaws.atlassian.net/jira/software/c/projects/CALLS/boards/2/backlog?epics=visible&issueType=10009)
-
 ### 3. Estrategia de pruebas:
 > [Estrategia de pruebas.pdf](https://github.com/user-attachments/files/16641808/Estrategia-pruebas.pdf)
 
