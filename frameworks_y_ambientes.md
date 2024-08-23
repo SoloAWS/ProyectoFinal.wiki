@@ -114,6 +114,9 @@
     - Puede ser excesivo para APIs muy simples
 
 - **AWS (Amazon Web Services)**: Plataforma de servicios en la nube para el backend.
+  - Amazon EC2: Para hospedar la aplicación FastAPI.
+  - Amazon RDS: Para la base de datos relacional.
+  - Amazon S3: Para almacenamiento de archivos (audios, imágenes, etc.).
   - Pros:
     - Amplia gama de servicios disponibles
     - Escalabilidad y flexibilidad
@@ -147,7 +150,7 @@
   - Implementar AWS CodePipeline para automatizar el proceso de integración y despliegue continuo (CI/CD).
   - Usar AWS CloudFormation para definir y gestionar la infraestructura como código.
 
-- **Estrategia de despliegue Blue-Green**:
+- **Estrategia de despliegue Blue-Green en Producción**:
   - Implementar dos entornos idénticos en producción: "Blue" (actual) y "Green" (nuevo).
   - Desplegar nuevas versiones en el entorno Green.
   - Realizar pruebas y validaciones en Green.
