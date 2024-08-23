@@ -1,7 +1,8 @@
 # Semana 3 - Entregables
 
 ### 1. Escenarios de calidad: 
-> []()
+> [Escenarios - Requisitos de calidad.pdf](https://github.com/user-attachments/files/16734225/Escenarios.-.Requisitos.de.calidad.pdf)
+
 
 ### 2. Historias de usuario: 
 > [Backlog Jira](https://soloaws.atlassian.net/jira/software/c/projects/CALLS/boards/2/backlog?epics=visible&issueParent=10027%2C10028%2C10030%2C10033%2C10035%2C10029%2C10031%2C10032%2C10034)
