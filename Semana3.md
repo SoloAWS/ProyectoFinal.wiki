@@ -6,8 +6,11 @@
 
 ### 2. Historias de usuario: 
 > [HU Estimadas y priorizadas](https://soloaws.atlassian.net/jira/software/c/projects/CALLS/boards/2/backlog?epics=visible&issueParent=10027%2C10028%2C10030%2C10033%2C10035%2C10029%2C10031%2C10032%2C10034&issueType=10006)
+
 > [Backlog de arquitectura](https://soloaws.atlassian.net/jira/software/c/projects/CALLS/boards/2/backlog?epics=visible&issueParent=10054&issueType=10006)
+
 > [Features](https://soloaws.atlassian.net/jira/software/c/projects/CALLS/boards/2/backlog?epics=visible&issueType=10009)
+
 > [Backlog completo](https://soloaws.atlassian.net/jira/software/c/projects/CALLS/boards/2/backlog?epics=visible)
 
 ### 3. Estrategia de pruebas:
