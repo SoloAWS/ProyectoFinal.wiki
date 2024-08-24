@@ -14,7 +14,7 @@
 
 
 ### 4. Definición de frameworks y ambientes:
-> [Frameworks y ambientes](frameworks_y_ambientes)
+> [Frameworks y ambientes](https://github.com/SoloAWS/ProyectoFinal/wiki/frameworks_y_ambientes)
 
 ### 5. Board del proyecto:
 > [Board](https://github.com/orgs/SoloAWS/projects/1)
