@@ -16,5 +16,5 @@
 ### 4. Definición de frameworks y ambientes:
 > [Frameworks y ambientes](frameworks_y_ambientes)
 
-### 6. Board del proyecto:
+### 5. Board del proyecto:
 > [Board](https://github.com/orgs/SoloAWS/projects/1)
