@@ -10,7 +10,7 @@
 > [Backlog en Jira](https://soloaws.atlassian.net/jira/software/c/projects/CALLS/boards/2/backlog?epics=visible)
 
 ### 3. Estrategia de pruebas:
-> [Estrategia-pruebas (1).pdf](https://github.com/user-attachments/files/16734580/Estrategia-pruebas.1.pdf)
+> [Estrategia-pruebas (v2).pdf](https://github.com/user-attachments/files/16734580/Estrategia-pruebas.1.pdf)
 
 
 ### 4. Definición de frameworks y ambientes:
