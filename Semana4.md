@@ -11,8 +11,7 @@
 > [Experimento 02 (S4)](experimento_2_semana_4)
 
 ### 3. Estrategia de pruebas:
-> [Estrategia-pruebas (v2).pdf](https://github.com/user-attachments/files/16734580/Estrategia-pruebas.1.pdf)
-
+> [Estrategia-pruebas (v3).pdf](https://github.com/user-attachments/files/16821874/Estrategia-pruebas.v3.pdf)
 
 ### 4. Board del proyecto:
 > [Board](https://github.com/orgs/SoloAWS/projects/1)
