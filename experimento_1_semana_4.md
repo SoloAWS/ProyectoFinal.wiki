@@ -1,5 +1,6 @@
+# Experimento 1
 
-1. Título del experimento:
+## 1. Título del experimento:
 
 | Atributo | Descripción |
 |----------|-------------|
@@ -10,7 +11,7 @@
 | Elementos de arquitectura involucrados | Sistema de reportes (Generación de Reportes, Consulta de Reportes, Caché de Reportes), Gestión de incidentes, API Gateway |
 | Esfuerzo estimado | 25 horas |
 
-2. Hipótesis de diseño:
+## 2. Hipótesis de diseño:
 
 |Hipótesis de diseño| |
 |-----------------------|-----------------------------------|
@@ -18,26 +19,26 @@
 |Historia de arquitectura asociada| Como **empresa registrada**, cuando **solicito un informe consolidado** dado que **el sistema está en operación normal**, quiero **que el reporte se genere en menos de 2 segundos** para **poder acceder a la información solicitada de manera rápida y oportuna**. Esto debe suceder **el 99.9% de las veces**.|
 | Nivel de incertidumbre | Medio |
 
-3. Estilos de arquitectura asociados:
+## 3. Estilos de arquitectura asociados:
 
 | Estilo | Análisis |
 |--------|----------|
 | Microservicios | Favorece: Escalabilidad, Modificabilidad. Desfavorece: Puede introducir latencia adicional entre servicios |
 |Capas|Favorece: Separación de responsabilidades, Mantenibilidad. Desfavorece: Puede aumentar la complejidad y el tiempo de respuesta si hay muchas capas|
 
-4. Tácticas de arquitectura asociadas:
+## 4. Tácticas de arquitectura asociadas:
 
 | Táctica | Descripción |
 |---------|-------------|
 | Múltiples copias (Caché) | Almacenar copias de reportes generados recientemente para reducir tiempo de respuesta |
 
-5. Patrón de arquitectura asociadas:
+## 5. Patrón de arquitectura asociadas:
 
 | Patrón| Descripción |
 |---------|-------------|
 | Patrón SRP | Separar responsabilidades de generación y consulta de reportes para optimizar cada proceso |
 
-7. Listado de componentes (Microservicios) involucrados:
+## 7. Listado de componentes (Microservicios) involucrados:
 
 | Componente | Propósito y comportamiento esperado | Tecnología Asociada |
 |------------|-------------------------------------|---------------------|
@@ -47,14 +48,14 @@
 | Caché de Reportes | Almacenar temporalmente reportes generados | Redis |
 | API Gateway | Enrutar solicitudes a los servicios apropiados | Python, Fast API |
 
-6. Listado de conectores involucrados:
+## 6. Listado de conectores involucrados:
 
 | Conector | Comportamiento deseado | Tecnología Asociada |
 |----------|------------------------|---------------------|
 | REST API | Comunicación entre API Gateway y microservicios | HTTP/JSON |
 | Caché | Acceso rápido a reportes almacenados | Redis Client |
 
-7. Tecnología asociada con el experimento:
+## 7. Tecnología asociada con el experimento:
 
 | Categoría | Tecnología |
 |-----------|------------|
@@ -64,7 +65,7 @@
 | Herramientas de análisis | JMeter |
 | Frameworks | FastAPI |
 
-8. Distribución de actividades por integrante:
+## 8. Distribución de actividades por integrante:
 
 | Integrante | Tareas a realizar | Esfuerzo Estimado |
 |------------|-------------------|-------------------|
