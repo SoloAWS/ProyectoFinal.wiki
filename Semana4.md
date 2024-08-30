@@ -6,7 +6,8 @@
 
 
 ### 2. Experimentos de arquitectura: 
-> 
+> [Experimento 01 (S4)](experimento_1_semana_4)
+> [Experimento 02 (S4)](experimento_2_semana_4)
 
 ### 3. Estrategia de pruebas:
 > [Estrategia-pruebas (v2).pdf](https://github.com/user-attachments/files/16734580/Estrategia-pruebas.1.pdf)
