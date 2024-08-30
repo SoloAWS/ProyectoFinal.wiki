@@ -10,6 +10,7 @@
 > - [Frameworks y ambientes](frameworks_y_ambientes)
 ***
 - [Semana 04](Semana4)
+> - [Diagramas alta resolución](diagramas_alta_res)
 ***
 - [Semana 05](Semana5)
 ***
