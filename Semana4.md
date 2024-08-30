@@ -2,7 +2,7 @@
 
 ### 1. Modelos de arquitectura y diseño detallado: 
 > 
-- > 
+> - [Diagramas alta resolución]()
 
 
 ### 2. Experimentos de arquitectura: 
