@@ -1,7 +1,8 @@
 # Semana 4 - Entregables
 
 ### 1. Modelos de arquitectura y diseño detallado: 
-> (Documento con diagramas)
+> [!CAUTION]
+> Documento con todos los diagramas
 
 > [Diagramas alta resolución](diagramas_alta_res)
 
