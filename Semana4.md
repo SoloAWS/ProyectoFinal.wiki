@@ -7,6 +7,7 @@
 
 ### 2. Experimentos de arquitectura: 
 > [Experimento 01 (S4)](experimento_1_semana_4)
+
 > [Experimento 02 (S4)](experimento_2_semana_4)
 
 ### 3. Estrategia de pruebas:
