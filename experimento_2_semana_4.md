@@ -1,4 +1,4 @@
-# Experimento 1
+# Experimento 2
 
 ## 1. Título del experimento:
 
