@@ -16,36 +16,35 @@
 |Hipótesis de diseño| |
 |-----------------------|-----------------------------------|
 | Punto de sensibilidad |   Tiempo de recuperación del sistema tras una falla (menos de 10 segundos) validando el uso de redundancia activa y CQRS||
-|Historia de arquitectura asociada| Como **empresa registrada**, cuando **solicito un informe consolidado** dado que **el sistema está en operación normal**, quiero **que el reporte se genere en menos de 2 segundos** para **poder acceder a la información solicitada de manera rápida y oportuna**. Esto debe suceder **el 99.9% de las veces**.|
+|Historia de arquitectura asociada| Como usuario final, cuando creo un nuevo incidente y el sistema falla, quiero que el sistema se recupere en menos de 10 segundos para poder continuar utilizando la aplicación sin interrupciones significativas. Esto debe suceder el 99.9% de las veces.|
 | Nivel de incertidumbre | Medio |
 
 ## 3. Estilos de arquitectura asociados:
 
 | Estilo | Análisis |
 |--------|----------|
-| Microservicios | Favorece: Escalabilidad, Modificabilidad. Desfavorece: Puede introducir latencia adicional entre servicios |
+| Microservicios | Favorece: Escalabilidad, Disponibilidad. Desfavorece: Introduce complejidad en la gestión de fallas |
 |Capas|Favorece: Separación de responsabilidades, Mantenibilidad. Desfavorece: Puede aumentar la complejidad y el tiempo de respuesta si hay muchas capas|
 
 ## 4. Tácticas de arquitectura asociadas:
 
 | Táctica | Descripción |
 |---------|-------------|
-| Múltiples copias (Caché) | Almacenar copias de reportes generados recientemente para reducir tiempo de respuesta |
+| Redundancia activa | Permite la recuperación rápida del sistema al tener instancias redundantes en operación simultánea. Si una falla, la otra toma su lugar sin interrumpir el servicio |
 
 ## 5. Patrón de arquitectura asociadas:
 
 | Patrón| Descripción |
 |---------|-------------|
-| Patrón SRP | Separar responsabilidades de generación y consulta de reportes para optimizar cada proceso |
+| Patrón SRP | Separar las responsabilidades de comandos y consultas para mejorar la escalabilidad y permitir una recuperación rápida en caso de fallas en los comandos |
 
 ## 7. Listado de componentes (Microservicios) involucrados:
 
 | Componente | Propósito y comportamiento esperado | Tecnología Asociada |
 |------------|-------------------------------------|---------------------|
-| Generación de Reportes | Crear nuevos reportes y almacenarlos en caché | Python, Fast API |
-| Consulta de Reportes | Recuperar reportes del caché o solicitar generación | Python, Fast API |
-| Gestión de incidentes | Recuperar los incidentes de un cliente en particular | Python, Fast API |
-| Caché de Reportes | Almacenar temporalmente reportes generados | Redis |
+| Comandos de Incidentes (Principal) | Procesar comandos relacionados con la creación y actualización de incidentes | Python, Fast API |
+| Comandos de Incidentes (Redundante) | Suplir al principal en caso de falla para asegurar la disponibilidad | Python, Fast API |
+| Receptor | Redirigir comandos al componente activo (principal o redundante) | Integrado en API Gateway |
 | API Gateway | Enrutar solicitudes a los servicios apropiados | Python, Fast API |
 
 ## 6. Listado de conectores involucrados:
@@ -53,7 +52,7 @@
 | Conector | Comportamiento deseado | Tecnología Asociada |
 |----------|------------------------|---------------------|
 | REST API | Comunicación entre API Gateway y microservicios | HTTP/JSON |
-| Caché | Acceso rápido a reportes almacenados | Redis Client |
+| Redundancia | Asegurar la continuidad del servicio en caso de falla | Configuración de red en el API Gateway |
 
 ## 7. Tecnología asociada con el experimento:
 
