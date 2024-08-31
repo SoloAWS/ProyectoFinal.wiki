@@ -38,7 +38,7 @@
 |---------|-------------|
 | Patrón SRP | Separar las responsabilidades de comandos y consultas para mejorar la escalabilidad y permitir una recuperación rápida en caso de fallas en los comandos |
 
-## 7. Listado de componentes (Microservicios) involucrados:
+## 6. Listado de componentes (Microservicios) involucrados:
 
 | Componente | Propósito y comportamiento esperado | Tecnología Asociada |
 |------------|-------------------------------------|---------------------|
@@ -47,30 +47,27 @@
 | Receptor | Redirigir comandos al componente activo (principal o redundante) | Integrado en API Gateway |
 | API Gateway | Enrutar solicitudes a los servicios apropiados | Python, Fast API |
 
-## 6. Listado de conectores involucrados:
+## 7. Listado de conectores involucrados:
 
 | Conector | Comportamiento deseado | Tecnología Asociada |
 |----------|------------------------|---------------------|
 | REST API | Comunicación entre API Gateway y microservicios | HTTP/JSON |
-| Redundancia | Asegurar la continuidad del servicio en caso de falla | Configuración de red en el API Gateway |
 
-## 7. Tecnología asociada con el experimento:
+## 8. Tecnología asociada con el experimento:
 
 | Categoría | Tecnología |
 |-----------|------------|
 | Lenguajes de programación | Python |
 | Plataforma de despliegue | Local/Docker |
-| Caché | Redis |
-| Herramientas de análisis | JMeter |
 | Frameworks | FastAPI |
 
-## 8. Distribución de actividades por integrante:
+## 9. Distribución de actividades por integrante:
 
 | Integrante | Tareas a realizar | Esfuerzo Estimado |
 |------------|-------------------|-------------------|
-| David | Configurar entorno de pruebas y herramientas de monitoreo | 5h |
-| Daniela | Implementar lógica de caché en el servicio de Consulta de Reportes | 7h |
-| Oscar | Desarrollar prueba de carga con JMeter | 6h |
-| Sebastian | Implementar lógica de generación de reportes e integración con caché | 7h |
+| David | Configurar entorno de pruebas y herramientas de monitoreo | 6h |
+| Oscar | Implementar la lógica de redundancia en el servicio de Comandos de Incidentes | 8h |
+| Daniela | Desarrollar y ejecutar pruebas de fallo para verificar que el sistema se recupera en menos de 10 segundos | 5h |
+| Sebastian | Implementar y verificar la separación de responsabilidades (CQRS) entre los servicios de Comandos y Consultas de Incidentes | 4h |
 
-Este experimento permitirá validar si la arquitectura propuesta, utilizando el patrón SRP y la táctica de caché, puede cumplir con el requisito de generar reportes en menos de 2 segundos en el 99% de las solicitudes.
+Este experimento está diseñado para probar la capacidad del sistema para recuperarse rápidamente de fallos utilizando redundancia activa y el patrón CQRS, asegurando así que las operaciones se reanudan en menos de 10 segundos después de una falla.
