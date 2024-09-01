@@ -1,7 +1,7 @@
 # Semana 4 - Entregables
 
 ### 1. Modelos de arquitectura y diseño detallado:
-> [Modelos de Arquitectura y Diseño detallado.pdf](https://github.com/user-attachments/files/16830266/Modelos.de.Arquitectura.y.Diseno.detallado.pdf)
+> [Modelos de Arquitectura y Diseño detallado.pdf](https://github.com/user-attachments/files/16830271/Modelos.de.Arquitectura.y.Diseno.detallado.pdf)
 
 > [Diagramas alta resolución](diagramas_alta_res)
 
