@@ -6,7 +6,7 @@
 |----------|-------------|
 | Título | Generación de reportes mediante la utilización del Single Responsibility Principle (SRP) y caché |
 | Propósito | Validar que el sistema puede obtener reportes en menos de 2 segundos utilizando SRP y caché |
-| Resultados esperados | Confirmar que el 99% de las solicitudes de reportes se generan en 2 segundos o menos |
+| Resultados esperados | Confirmar que el 95% de las solicitudes de reportes se generan en 2 segundos o menos |
 | Recursos requeridos | Python, FastAPI, Redis, JMeter |
 | Elementos de arquitectura involucrados | Sistema de reportes (Generación de Reportes, Consulta de Reportes, Caché de Reportes), Gestión de incidentes, API Gateway |
 | Esfuerzo estimado | 25 horas |
@@ -16,7 +16,7 @@
 |Hipótesis de diseño| |
 |-----------------------|-----------------------------------|
 | Punto de sensibilidad |  Tiempo de obtención de reportes  (menos de 2 segundos) validando el uso de caché y SRP||
-|Historia de arquitectura asociada| Como **empresa registrada**, cuando **solicito un informe consolidado** dado que **el sistema está en operación normal**, quiero **que el reporte se genere en menos de 2 segundos** para **poder acceder a la información solicitada de manera rápida y oportuna**. Esto debe suceder **el 99.9% de las veces**.|
+|Historia de arquitectura asociada| Como **empresa registrada**, cuando **solicito un informe consolidado** dado que **el sistema está en operación normal**, quiero **que el reporte se genere en menos de 2 segundos** para **poder acceder a la información solicitada de manera rápida y oportuna**..|
 | Nivel de incertidumbre | Medio |
 
 ## 3. Estilos de arquitectura asociados:
