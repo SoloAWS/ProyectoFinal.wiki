@@ -36,7 +36,7 @@
 
 | Patrón| Descripción |
 |---------|-------------|
-| Patrón SRP | Separar las responsabilidades de comandos y consultas para mejorar la escalabilidad y permitir una recuperación rápida en caso de fallas en los comandos |
+| Patrón CQRS | Separar las responsabilidades de comandos y consultas para mejorar la escalabilidad y permitir una recuperación rápida en caso de fallas en los comandos |
 
 ## 6. Listado de componentes (Microservicios) involucrados:
 
