@@ -3,13 +3,13 @@
 ### 1. Modelos de arquitectura y diseño detallado:
 > [Modelos de Arquitectura y Diseño detallado.pdf](https://github.com/user-attachments/files/16830271/Modelos.de.Arquitectura.y.Diseno.detallado.pdf)
 
-> [Diagramas alta resolución](diagramas_alta_res)
+> [Diagramas alta resolución](https://github.com/SoloAWS/ProyectoFinal/wiki/diagramas_alta_res)
 
 
 ### 2. Experimentos de arquitectura: 
-> [Experimento 01 (S4)](experimento_1_semana_4)
+> [Experimento 01 (S4)](https://github.com/SoloAWS/ProyectoFinal/wiki/experimento_1_semana_4)
 
-> [Experimento 02 (S4)](experimento_2_semana_4)
+> [Experimento 02 (S4)](https://github.com/SoloAWS/ProyectoFinal/wiki/experimento_2_semana_4)
 
 ### 3. Estrategia de pruebas:
 > [Estrategia-pruebas (v3).pdf](https://github.com/user-attachments/files/16821874/Estrategia-pruebas.v3.pdf)
