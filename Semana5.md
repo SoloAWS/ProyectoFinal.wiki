@@ -12,7 +12,7 @@
 > [Experimento 02 (S5)](https://github.com/SoloAWS/ProyectoFinal/wiki/experimento_2_semana_5)
 
 ### 3. Estrategia de pruebas:
-> [Estrategia-pruebas (v3).pdf](https://github.com/user-attachments/files/16821874/Estrategia-pruebas.v3.pdf)
+> [Estrategia-pruebas (v4).pdf](https://github.com/user-attachments/files/16913421/Estrategia-pruebas.v4.pdf)
 
 ### 4. Board del proyecto:
 > [Board](https://github.com/orgs/SoloAWS/projects/1)
