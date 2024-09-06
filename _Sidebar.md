@@ -15,6 +15,9 @@
 > - [Experimento 02 (S4)](experimento_2_semana_4)
 ***
 - [Semana 05](Semana5)
+> - [Diagramas alta resolución (S5)](diagramas_alta_res_semana_5)
+> - [Experimento 01 (S4)](experimento_1_semana_5)
+> - [Experimento 02 (S4)](experimento_2_semana_5)
 ***
 - [Semana 06](Semana6)
 ***
