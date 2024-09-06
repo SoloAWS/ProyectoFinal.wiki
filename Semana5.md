@@ -3,7 +3,7 @@
 ### 1. Modelos de arquitectura y diseño detallado:
 > [Modelos de Arquitectura y Diseño detallado.pdf](https://github.com/user-attachments/files/16830271/Modelos.de.Arquitectura.y.Diseno.detallado.pdf)
 
-> [Diagramas alta resolución](https://github.com/SoloAWS/ProyectoFinal/wiki/diagramas_alta_res)
+> [Diagramas alta resolución](https://github.com/SoloAWS/ProyectoFinal/wiki/diagramas_alta_res_semana_5)
 
 
 ### 2. Experimentos de arquitectura: 
