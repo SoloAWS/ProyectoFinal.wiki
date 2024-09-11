@@ -60,7 +60,7 @@
 | Categoría | Tecnología |
 |-----------|------------|
 | Lenguajes de programación | Python |
-| Plataforma de despliegue | Local/Docker |
+| Plataforma de despliegue | AWS/Docker |
 | Caché | Redis |
 | Herramientas de análisis | JMeter |
 | Frameworks | FastAPI |
