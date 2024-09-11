@@ -20,6 +20,7 @@
 > - [Experimento 02 (S5)](experimento_2_semana_5)
 ***
 - [Semana 06](Semana6)
+> - [Experimento 01](experimento_1_semana_6)
 ***
 - [Semana 07](Semana7)
 ***
