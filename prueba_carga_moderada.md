@@ -1,4 +1,4 @@
-# Prueba de Carga con Incremento Moderado
+# Prueba de Carga Alta con Incremento Moderado
 
 ## Objetivo
 Evaluar el rendimiento del sistema bajo una carga moderada de usuarios concurrentes.
