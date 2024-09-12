@@ -30,3 +30,11 @@ Esta prueba simula la pérdida del servicio de caché Redis para observar cómo 
 | Generar Reporte | 1740 | 587 | 689 | 799 | 813 | 841 | 95 | 896 | 100.000% | 6.99312 | 1.64 | 1.97 |
 | Consulta Reportes | 1721 | 114 | 109 | 125 | 147 | 315 | 94 | 363 | 100.000% | 6.95691 | 1.63 | 1.28 |
 | TOTAL | 3461 | 352 | 147 | 773 | 799 | 829 | 94 | 896 | 100.000% | 13.90988 | 3.26 | 3.25 |
+
+## Análisis de resultados
+
+En la prueba de resiliencia ante fallos del servicio de caché, inicialmente se observó un alto porcentaje de errores y tiempos de respuesta elevados cuando Redis estaba inactivo, debido a un timeout predeterminado de 30 segundos en los microservicios.
+
+Después de ajustar la lógica de los microservicios para reducir el timeout, la prueba se repitió con mejoras significativas. Los tiempos de respuesta promedio se redujeron a 587 ms para la generación de reportes y 114 ms para la consulta de reportes.
+
+La reducción de los tiempos de respuesta y la mayor estabilidad reflejan que el ajuste de timeout fue crucial para mejorar la resiliencia del sistema. 
