@@ -12,3 +12,8 @@ Esta prueba simula la pérdida del servicio de caché Redis para observar cómo 
   - **Loop Count:** 180
 
 ## Resultados
+
+<img width="1135" alt="Response Time Graph - No Redis" src="https://github.com/user-attachments/assets/b01c9a9d-66a9-4ef1-ae8c-f35406ebe63a">
+
+<img width="1135" alt="Response Time Graph - No Redis - Ajustado" src="https://github.com/user-attachments/assets/4455cd41-3f1e-4a87-99eb-33e468a024e3">
+
