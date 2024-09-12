@@ -12,3 +12,5 @@ Se simulan picos de tráfico para observar si el sistema mantiene tiempos de res
   - **Loop Count:** 1 loop
 
 ## Resultados
+
+<img width="1135" alt="Response Time Graph - Spike" src="https://github.com/user-attachments/assets/280ead66-3f09-49db-bf20-afc8489716fb">
