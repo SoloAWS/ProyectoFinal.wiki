@@ -1,7 +1,7 @@
 # Prueba de Carga Alta con Incremento Moderado
 
 ## Objetivo
-Evaluar el rendimiento del sistema bajo una carga moderada de usuarios concurrentes.
+Evaluar el rendimiento del sistema bajo una carga alta con un incremento moderado de usuarios concurrentes.
 
 ## Descripción 
 Esta prueba simula un aumento progresivo de usuarios para observar el comportamiento del sistema con múltiples solicitudes simultáneas y verificar si el tiempo de respuesta se mantiene por debajo de los 2 segundos.
