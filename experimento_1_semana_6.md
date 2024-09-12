@@ -4,6 +4,10 @@
 
 Validar que el sistema puede presentar reportes en menos de 2 segundos utilizando SRP (Single Responsibility Principle) y caché.
 
+## Repositorio Experimento 1
+
+En este enlace se encuentra el código utilizado en los microservicios de prueba: https://github.com/SoloAWS/experimento1
+
 ## Configuración del Ambiente
 
 Video demostración de configuración para pruebas:
