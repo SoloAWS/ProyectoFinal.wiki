@@ -25,6 +25,7 @@
 >   - [Prueba spike](prueba_spike)
 >   - [Prueba soaking](prueba_soaking)
 >   - [Prueba fallo simulado](prueba_fallo)
+>   - [Análsis Consolidado](análsis_consolidado)
 ***
 - [Semana 07](Semana7)
 ***
