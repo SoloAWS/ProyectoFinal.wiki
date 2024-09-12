@@ -10,6 +10,5 @@ La prueba de soaking simula una tasa de solicitudes constante para detectar posi
   - **Usuarios Concurrentes:** 20 threads
   - **Ramp-up:** 30 segundos
   - **Loop Count:** 180
-  - **Duración Aproximada:** 3.5 minutos
 
 ## Resultados
