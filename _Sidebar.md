@@ -21,6 +21,10 @@
 ***
 - [Semana 06](Semana6)
 > - [Experimento 01](experimento_1_semana_6)
+>   - [Prueba carga moderada](prueba_carga_moderada)
+>   - [Prueba spike](prueba_spike)
+>   - [Prueba soaking](prueba_soaking)
+>   - [Prueba fallo simulado](prueba_fallo)
 ***
 - [Semana 07](Semana7)
 ***
