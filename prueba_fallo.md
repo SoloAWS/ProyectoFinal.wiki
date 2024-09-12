@@ -14,10 +14,11 @@ Esta prueba simula la pérdida del servicio de caché Redis para observar cómo 
 ## Resultados
 
 <img width="1135" alt="Response Time Graph - No Redis" src="https://github.com/user-attachments/assets/b01c9a9d-66a9-4ef1-ae8c-f35406ebe63a">
-Label,# Samples,Average,Median,90% Line,95% Line,99% Line,Min,Max,Error %,Throughput,Received KB/sec,Sent KB/sec
-Generar Reporte,1559,1360,1086,1374,1506,30095,91,30106,34.702%,5.47969,2.24,1.55
-Consulta Reportes,1559,400,108,126,169,22195,95,22347,32.970%,5.10851,2.10,0.93
-TOTAL,3118,880,170,1288,1388,22234,91,30106,33.836%,10.16731,4.17,2.36
+| Label | # Samples | Average | Median | 90% Line | 95% Line | 99% Line | Min | Max | Error % | Throughput | Received KB/sec | Sent KB/sec |
+|-------|-----------|---------|--------|----------|----------|----------|-----|-----|---------|------------|-----------------|-------------|
+| Generar Reporte | 1559 | 1360 | 1086 | 1374 | 1506 | 30095 | 91 | 30106 | 34.702% | 5.47969 | 2.24 | 1.55 |
+| Consulta Reportes | 1559 | 400 | 108 | 126 | 169 | 22195 | 95 | 22347 | 32.970% | 5.10851 | 2.10 | 0.93 |
+| TOTAL | 3118 | 880 | 170 | 1288 | 1388 | 22234 | 91 | 30106 | 33.836% | 10.16731 | 4.17 | 2.36 |
 
 
 
