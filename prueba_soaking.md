@@ -12,3 +12,5 @@ La prueba de soaking simula una tasa de solicitudes constante para detectar posi
   - **Loop Count:** 180
 
 ## Resultados
+
+<img width="1135" alt="Response Time Graph - Soak" src="https://github.com/user-attachments/assets/c516e9a0-eec9-4008-a434-a4c65c746b3e">
