@@ -24,3 +24,11 @@ Esta prueba simula un aumento progresivo de usuarios para observar el comportami
 | Consulta Reportes | 650 | 107 | 107 | 114 | 118 | 131 | 94 | 176 | 0.000% | 10.86411 | 4.38 | 2.01 |
 | TOTAL | 1300 | 272 | 176 | 459 | 513 | 1087 | 94 | 1936 | 0.000% | 21.24391 | 9.20 | 4.96 |
 
+## Análisis de resultados
+
+Los resultados de la prueba de carga con un incremento moderado proporcionan una visión detallada del rendimiento del sistema bajo condiciones de uso simultáneo. Con 650 usuarios concurrentes y un tiempo de ramp-up de 60 segundos, el sistema mostró un rendimiento aceptable con tiempos de respuesta promedio para la generación de reportes y consulta de reportes significativamente por debajo del umbral de 2 segundos. 
+
+La generación de reportes tuvo un tiempo de respuesta promedio de 438 ms, con un 99% de las respuestas por debajo de 1.631 segundos, mientras que la consulta de reportes mantuvo un promedio de 107 ms y un 99% de las respuestas por debajo de 131 ms. La tasa de errores fue del 0%, lo que indica que no hubo fallos durante la prueba. 
+
+Estos resultados confirman que el sistema cumple con el requisito de generar y consultar reportes en menos de 2 segundos en un escenario de carga moderada, validando así la efectividad de la arquitectura implementada.
+
