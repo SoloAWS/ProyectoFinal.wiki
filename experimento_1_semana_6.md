@@ -9,6 +9,7 @@ Validar que el sistema puede presentar reportes en menos de 2 segundos utilizand
 Video demostración de configuración para pruebas:
 
 [![Video Experimento 1](https://img.youtube.com/vi/3x4c6ppWakg/0.jpg)](https://www.youtube.com/watch?v=3x4c6ppWakg)
+
 https://youtu.be/3x4c6ppWakg
 
 ### Arquitectura
