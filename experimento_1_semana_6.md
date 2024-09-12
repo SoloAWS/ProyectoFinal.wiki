@@ -6,6 +6,8 @@ Validar que el sistema puede presentar reportes en menos de 2 segundos utilizand
 
 ## Configuración del Ambiente
 
+Video demostración de configuración para pruebas: https://youtu.be/3x4c6ppWakg
+
 ### Arquitectura
 
 ![Arquitectura](https://github.com/user-attachments/assets/8ee869a2-8944-41f5-96a4-abbb8398e8d7)
