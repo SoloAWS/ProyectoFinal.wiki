@@ -21,7 +21,7 @@ Esta prueba simula la pérdida del servicio de caché Redis para observar cómo 
 | Consulta Reportes | 1559 | 400 | 108 | 126 | 169 | 22195 | 95 | 22347 | 32.970% | 5.10851 | 2.10 | 0.93 |
 | TOTAL | 3118 | 880 | 170 | 1288 | 1388 | 22234 | 91 | 30106 | 33.836% | 10.16731 | 4.17 | 2.36 |
 
-
+### Resultados después de ajustar la lógica de los microservicios
 
 <img width="1135" alt="Response Time Graph - No Redis - Ajustado" src="https://github.com/user-attachments/assets/4455cd41-3f1e-4a87-99eb-33e468a024e3">
 
