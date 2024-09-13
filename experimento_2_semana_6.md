@@ -4,7 +4,7 @@
 
 Validar que el sistema puede recuperarse en menos de 10 segundos utilizando redundancia activa y CQRS.
 
-## Repositorio Experimento 1
+## Repositorio Experimento 2
 
 En este enlace se encuentra el código utilizado en los microservicios de prueba: https://github.com/SoloAWS/experimento-2
 
