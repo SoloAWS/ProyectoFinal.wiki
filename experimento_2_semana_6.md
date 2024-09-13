@@ -31,7 +31,7 @@ Siga los enlaces a cada prueba para ver las instrucciones detalladas de ejecuci�
 
 ## Análisis de Resultados
 
-Después de ejecutar todas las pruebas, compile los resultados en el archivo [analisis_resultados](analisis_resultados).
+Después de ejecutar todas las pruebas, compile los resultados en el archivo [analisis_resultados](analisis_resultados_exp2).
 
 
 
