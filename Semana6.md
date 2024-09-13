@@ -1,4 +1,4 @@
-# Semana 5 - Entregables
+# Semana 6 - Entregables
 
 ### 1. Experimentos de arquitectura: 
 > [Experimento 01 (S6)](https://github.com/SoloAWS/ProyectoFinal/wiki/experimento_1_semana_6)
@@ -11,6 +11,6 @@
 > [Movil]
 
 ### 3. Video
-> [Video](https://uniandes.voicethread.com/myvoice/thread/28960370/163307183)
+> [Video]()
 
 
