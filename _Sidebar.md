@@ -26,6 +26,9 @@
 >   - [Prueba soaking](prueba_soaking)
 >   - [Prueba fallo simulado](prueba_fallo)
 >   - [Análsis Consolidado](análsis_consolidado)
+
+> - [Experimento 02](experimento_2_semana_6)
+
 ***
 - [Semana 07](Semana7)
 ***
