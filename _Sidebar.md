@@ -28,6 +28,9 @@
 >   - [Análsis Consolidado](análsis_consolidado)
 
 > - [Experimento 02](experimento_2_semana_6)
+>   - [Prueba failover](prueba_failover)
+>   - [Prueba consistencia](prueba_consistencia)
+>   - [Prueba de carga failover](prueba_carga_failover)
 
 ***
 - [Semana 07](Semana7)
