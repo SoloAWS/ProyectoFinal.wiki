@@ -31,6 +31,7 @@
 >   - [Prueba failover](prueba_failover)
 >   - [Prueba consistencia](prueba_consistencia)
 >   - [Prueba de carga failover](prueba_carga_failover)
+>   - [Análisis de resultados](analisis_resultados_exp2)
 
 ***
 - [Semana 07](Semana7)
