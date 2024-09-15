@@ -15,6 +15,10 @@ En este enlace se encuentra el código utilizado en los microservicios de prueba
 3. Navegue al directorio del proyecto.
 4. Ejecute `docker-compose up --build` para iniciar todos los servicios.
 
+Video demostración:
+
+[![Video Experimento 2](https://www.youtube.com/watch?v=orJqUUksX5o)
+
 ### Arquitectura
 
 ![Modelos-Disponibilidad EC010 V2 drawio](https://github.com/user-attachments/assets/fa6f9ed3-0a7b-4f37-b120-3f7b07c1683b)
