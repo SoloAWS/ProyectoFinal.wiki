@@ -13,9 +13,7 @@ En este enlace se encuentra el código utilizado en los microservicios de prueba
 3. Navegue al directorio del proyecto.
 4. Ejecute `docker-compose up --build` para iniciar todos los servicios.
 
-Video demostración:
-
-[Video Experimento 2](https://www.youtube.com/watch?v=orJqUUksX5o)# Experimento 2
+Video demostración: [Video Experimento 2](https://www.youtube.com/watch?v=orJqUUksX5o)
 
 ### Arquitectura
 
