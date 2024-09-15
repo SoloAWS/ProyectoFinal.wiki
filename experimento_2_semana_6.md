@@ -1,5 +1,3 @@
-# Experimento 2
-
 ## Propósito
 
 Validar que el sistema puede recuperarse en menos de 10 segundos utilizando redundancia activa y CQRS.
@@ -17,7 +15,7 @@ En este enlace se encuentra el código utilizado en los microservicios de prueba
 
 Video demostración:
 
-[![Video Experimento 2](https://www.youtube.com/watch?v=orJqUUksX5o)
+[Video Experimento 2](https://www.youtube.com/watch?v=orJqUUksX5o)# Experimento 2
 
 ### Arquitectura
 
