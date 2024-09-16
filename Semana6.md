@@ -11,6 +11,6 @@
 > [Movil - Figma](https://www.figma.com/proto/A1MBxaSwFR3Z2HtpSxw8HV/Material-3-Design-Kit-(Community)?node-id=56806-1726&t=p4KaFpdHm80WcSGB-1)
 
 ### 3. Video
-> [Video]()
+> [Video](https://uniandes.voicethread.com/myvoice/thread/29013307)
 
 
