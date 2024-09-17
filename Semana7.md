@@ -14,12 +14,13 @@
 ### 3. Modelos de arquitectura y diseño detallado:
 > [Modelos de Arquitectura y Diseño detallado.pdf](https://github.com/user-attachments/files/16913631/Modelos.de.Arquitectura.y.Diseno.detallado.pdf)
 
+### 4. Plan de trabajo Proyecto Final 2
+> (Versión inicial del plan de trabajo Proyecto Final 2)[https://soloaws.atlassian.net/jira/software/c/projects/CALLS/boards/2/backlog?epics=visible]
 
-
-### 4. Board del proyecto:
+### 5. Board del proyecto:
 > [Board](https://github.com/orgs/SoloAWS/projects/1)
 
-### 5. Video
+### 6. Video
 > [Video]()
 
 
