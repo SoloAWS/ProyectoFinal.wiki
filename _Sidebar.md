@@ -35,6 +35,19 @@
 
 ***
 - [Semana 07](Semana7)
+> - [Experimento 01](experimento_1_semana_7)
+>   - [Prueba carga alta incremento moderado](prueba_carga_moderada)
+>   - [Prueba spike](prueba_spike)
+>   - [Prueba soaking](prueba_soaking)
+>   - [Prueba fallo simulado](prueba_fallo)
+>   - [Análsis Consolidado](análsis_consolidado)
+
+> - [Experimento 02](experimento_2_semana_7)
+>   - [Prueba failover](prueba_failover)
+>   - [Prueba consistencia](prueba_consistencia)
+>   - [Prueba de carga failover](prueba_carga_failover)
+>   - [Análisis de resultados](analisis_resultados_exp2)
+
 ***
 - [Semana 08](Semana8)
 
