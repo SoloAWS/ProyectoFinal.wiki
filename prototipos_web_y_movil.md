@@ -6,11 +6,12 @@ Para Web Existen dos flujos que cubren las funcionalidades del Proyecto Final 2:
 
 ## Usabilidad y localización
 Dentro de usabilidad se tomaron en cuenta las siguientes decisiones de diseño:
-Información estructurada: La información está bien estructurada en páginas distintas, lo que facilita la comprensión rápida de los datos clave.
-Menú lateral: Ofrece acceso rápido a otras secciones como Reportes y Consultar incidentes.
-Idioma y configuración: La opción de cambio de idioma (ES/DO) en la esquina superior derecha mejora la accesibilidad para usuarios de diferentes regiones.
-Consistencia visual: El uso de un esquema de colores coherente y un diseño uniforme contribuye a una experiencia de usuario cohesiva.
-Espacio en blanco: El uso efectivo del espacio en blanco ayuda a separar las secciones y evita la sobrecarga visual.
+
+* Información estructurada: La información está bien estructurada en páginas distintas, lo que facilita la comprensión rápida de los datos clave.
+* Menú lateral: Ofrece acceso rápido a otras secciones como Reportes y Consultar incidentes.
+* Idioma y configuración: La opción de cambio de idioma (ES/DO) en la esquina superior derecha mejora la accesibilidad para usuarios de diferentes regiones.
+* Consistencia visual: El uso de un esquema de colores coherente y un diseño uniforme contribuye a una experiencia de usuario cohesiva.
+* Espacio en blanco: El uso efectivo del espacio en blanco ayuda a separar las secciones y evita la sobrecarga visual.
 
 * **Localización e internacionalización** disponible en todas las páginas:
 El propósito es que al cambiar de lenguaje o de ubicación, se actualicen los formatos de fechas, precios y el idioma a utilizar.
