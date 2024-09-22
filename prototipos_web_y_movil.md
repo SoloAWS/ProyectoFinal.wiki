@@ -26,3 +26,11 @@ El propósito es que al cambiar de lenguaje o de ubicación, se actualicen los f
 > ![image](https://github.com/user-attachments/assets/807d700e-cac5-4426-b026-1cbd3d5c2f0a)
 
 # Prototipo Móvil
+Para el caso movil, se toma en cuenta el flujo de acciones que un usuario final puede realizar en la aplicacion.
+
+## Usabilidad
+Dentro de usabilidad se tomaron en cuenta las siguientes decisiones de diseño:
+* Diseño limpio y minimalista: La interfaz es simple y directa, lo que facilita la navegación y comprensión rápida.
+* Barra de búsqueda prominente: El campo de búsqueda está bien ubicado y es fácilmente visible, permitiendo a los usuarios encontrar incidentes específicos rápidamente.
+* Botón de acción flotante: El botón "+" en la esquina inferior derecha proporciona acceso rápido para añadir nuevos incidentes.
+* Menú de opciones: El icono de tres puntos en la esquina superior derecha sugiere al usuario la presencia de un menú con opciones adicionales.
