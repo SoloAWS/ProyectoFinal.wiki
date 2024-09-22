@@ -4,7 +4,7 @@ Para Web Existen dos flujos que cubren las funcionalidades del Proyecto Final 2:
 
 ![image](https://github.com/user-attachments/assets/724076db-5f87-445a-93e5-3ba3dd447e49)
 
-* Localización e internacionalización disponible en todas las páginas:
+* **Localización e internacionalización** disponible en todas las páginas:
 El propósito es que al cambiar de lenguaje o de ubicación, se actualicen los formatos de fechas, precios y el idioma a utilizar.
 
 ![image](https://github.com/user-attachments/assets/c6ac2c2a-948f-45d1-b477-b148985000e4)
