@@ -13,7 +13,7 @@ Dentro de usabilidad se tomaron en cuenta las siguientes decisiones de diseño:
 * Consistencia visual: El uso de un esquema de colores coherente y un diseño uniforme contribuye a una experiencia de usuario cohesiva.
 * Espacio en blanco: El uso efectivo del espacio en blanco ayuda a separar las secciones y evita la sobrecarga visual.
 
-* **Localización e internacionalización** disponible en todas las páginas:
+**Localización e internacionalización** disponible en todas las páginas:
 El propósito es que al cambiar de lenguaje o de ubicación, se actualicen los formatos de fechas, precios y el idioma a utilizar.
 
 > ![image](https://github.com/user-attachments/assets/c6ac2c2a-948f-45d1-b477-b148985000e4)
