@@ -35,7 +35,7 @@
 
 ***
 - [Semana 07](Semana7)
-> [Prototipos Web y Móvil](prototipos_web_y_movil)
+> - [Prototipos Web y Móvil](prototipos_web_y_movil)
 > - [Experimento 01](experimento_1_semana_7)
 >   - [Prueba carga alta incremento moderado](prueba_carga_moderada)
 >   - [Prueba spike](prueba_spike)
