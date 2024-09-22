@@ -6,8 +6,6 @@
 > [Movil - Figma](https://www.figma.com/proto/A1MBxaSwFR3Z2HtpSxw8HV/Material-3-Design-Kit-(Community)?node-id=56806-1726&t=p4KaFpdHm80WcSGB-1)
 > > La navegabilidad está habilitada en los prototipos de Figma. [Prototipos Web y Móvil](prototipos_web_y_movil)
 
-Para Web Existen dos flujos que cubren las funcionalidades del Proyecto Final 2: Registro Cliente de ABCall y Acceso Gestor de ABCall
-
 ### 2. Experimentos:
 
 > [Experimento 01 (S7)](https://github.com/SoloAWS/ProyectoFinal/wiki/experimento_1_semana_7)
