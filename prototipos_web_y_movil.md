@@ -70,8 +70,6 @@ Para el caso movil, se toma en cuenta el flujo de acciones que un usuario final 
    - Priorización de contenido esencial para pantallas pequeñas.
    - Uso eficiente del espacio limitado.
 
-> ![image](https://github.com/user-attachments/assets/c6ac2c2a-948f-45d1-b477-b148985000e4)
-
 
 * Demo de interacción del prototipo: [Mobile - Figma](https://www.figma.com/proto/A1MBxaSwFR3Z2HtpSxw8HV/Material-3-Design-Kit-(Community)?node-id=56840-26112&node-type=canvas&t=J35LxWQ93ByI02kP-1&scaling=min-zoom&content-scaling=fixed&page-id=56806%3A1726&starting-point-node-id=56840%3A26112)
 
