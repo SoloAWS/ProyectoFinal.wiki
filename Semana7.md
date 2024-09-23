@@ -24,6 +24,7 @@
 
 ### 6. Video
 > [Video](https://youtu.be/wBZUc1H6ogQ)
+
 > [Video VoiceThread](https://uniandes.voicethread.com/myvoice/thread/29083612)
 
 
