@@ -73,7 +73,7 @@ Para el caso movil, se toma en cuenta el flujo de acciones que un usuario final 
 > ![image](https://github.com/user-attachments/assets/c6ac2c2a-948f-45d1-b477-b148985000e4)
 
 
-* Demo de interacción del prototipo: [Web - Figma](https://www.figma.com/proto/053DSkFYoJ3tLwJwW6mwqx/Proyecto-Final---Web?page-id=7606%3A10680&node-id=7611-10120&node-type=frame&viewport=1153%2C539%2C0.16&t=Qa7JcP45pRP8g1l3-1&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=7611%3A10120&show-proto-sidebar=1)
+* Demo de interacción del prototipo: [Mobile - Figma](https://www.figma.com/proto/A1MBxaSwFR3Z2HtpSxw8HV/Material-3-Design-Kit-(Community)?node-id=56840-26112&node-type=canvas&t=J35LxWQ93ByI02kP-1&scaling=min-zoom&content-scaling=fixed&page-id=56806%3A1726&starting-point-node-id=56840%3A26112)
 
 * El diseño web está disponible en el siguiente enlace: https://www.figma.com/design/053DSkFYoJ3tLwJwW6mwqx/Proyecto-Final---Web?node-id=7606-10680&t=222y4NzdZrJ757r5-1
 
