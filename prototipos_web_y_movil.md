@@ -7,8 +7,6 @@ Para Web Existen dos flujos que cubren las funcionalidades del Proyecto Final 2:
 ## Usabilidad y localización
 Dentro de usabilidad se tomaron en cuenta las siguientes decisiones de diseño:
 
-Usabilidad en Diseño Web:
-
 1. Visibilidad del estado del sistema:
    - Feedback visual claro para acciones del usuario.
 
