@@ -23,6 +23,6 @@
 > [Board](https://github.com/orgs/SoloAWS/projects/1)
 
 ### 6. Video
-> [Video](https://uniandes.voicethread.com/myvoice/thread/29080910)
+> [Video](https://youtu.be/wBZUc1H6ogQ)
 
 
