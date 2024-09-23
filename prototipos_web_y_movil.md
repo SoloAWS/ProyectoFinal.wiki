@@ -7,11 +7,47 @@ Para Web Existen dos flujos que cubren las funcionalidades del Proyecto Final 2:
 ## Usabilidad y localización
 Dentro de usabilidad se tomaron en cuenta las siguientes decisiones de diseño:
 
-* Información estructurada: La información está bien estructurada en páginas distintas, lo que facilita la comprensión rápida de los datos clave.
-* Menú lateral: Ofrece acceso rápido a otras secciones como Reportes y Consultar incidentes.
-* Idioma y configuración: La opción de cambio de idioma (ES/CO) en la esquina superior derecha mejora la accesibilidad para usuarios de diferentes regiones.
-* Consistencia visual: El uso de un esquema de colores coherente y un diseño uniforme contribuye a una experiencia de usuario cohesiva.
-* Espacio en blanco: El uso efectivo del espacio en blanco ayuda a separar las secciones y evita la sobrecarga visual.
+Usabilidad en Diseño Web:
+
+1. Visibilidad del estado del sistema:
+   - Barras de progreso para procesos multi-paso.
+   - Feedback visual claro para acciones del usuario.
+
+2. Correspondencia con el mundo real:
+   - Organización de información en categorías lógicas y familiares.
+   - Uso de lenguaje claro y no técnico.
+
+3. Control y libertad:
+   - Opciones claras para cancelar acciones o salir de áreas.
+   - Historial de navegación accesible y funcional.
+
+4. Consistencia y estándares:
+   - Diseño coherente en todas las páginas del sitio.
+   - Uso de convenciones web establecidas (logo en la esquina superior izquierda, menú principal horizontal).
+
+5. Prevención de errores:
+   - Validación de formularios en tiempo real.
+   - Confirmaciones para acciones irreversibles.
+
+6. Reconocimiento sobre recuerdo:
+   - Navegación clara y siempre visible.
+   - Breadcrumbs para sitios con estructura profunda.
+
+7. Flexibilidad y eficiencia:
+   - Atajos de teclado para usuarios avanzados.
+   - Personalización de dashboards o vistas.
+
+8. Estética y diseño minimalista:
+   - Jerarquía visual clara.
+   - Uso efectivo del espacio en blanco para mejorar la legibilidad.
+
+9. Ayuda con errores:
+   - Mensajes de error claros con sugerencias de corrección.
+   - Páginas 404 útiles con opciones de navegación.
+
+10. Ayuda y documentación:
+    - Sección de FAQ fácilmente accesible.
+    - Búsqueda en la documentación y ayuda contextual.
 
 **Localización e internacionalización** disponible en todas las páginas:
 El propósito es que al cambiar de lenguaje o de ubicación, se actualicen los formatos de fechas, precios y el idioma a utilizar.
@@ -29,8 +65,43 @@ El propósito es que al cambiar de lenguaje o de ubicación, se actualicen los f
 Para el caso movil, se toma en cuenta el flujo de acciones que un usuario final puede realizar en la aplicacion.
 
 ## Usabilidad
-Dentro de usabilidad se tomaron en cuenta las siguientes decisiones de diseño:
-* Diseño limpio y minimalista: La interfaz es simple y directa, lo que facilita la navegación y comprensión rápida.
-* Barra de búsqueda prominente: El campo de búsqueda está bien ubicado y es fácilmente visible, permitiendo a los usuarios encontrar incidentes específicos rápidamente.
-* Botón de acción flotante: El botón "+" en la esquina inferior derecha proporciona acceso rápido para añadir nuevos incidentes.
-* Menú de opciones: El icono de tres puntos en la esquina superior derecha sugiere al usuario la presencia de un menú con opciones adicionales.
+
+1. Visibilidad del estado del sistema: 
+   - Indicadores claros de carga y progreso adaptados a pantallas pequeñas.
+   - Retroalimentación táctil y visual inmediata para acciones del usuario.
+
+2. Correspondencia con el mundo real:
+   - Uso de gestos intuitivos (deslizar, pellizcar para zoom).
+   - Iconografía familiar y metáforas visuales adaptadas a contextos móviles.
+
+3. Control y libertad:
+   - Opciones de "Deshacer" fácilmente accesibles.
+   - Navegación simplificada con botones de "Atrás" prominentes.
+
+4. Consistencia y estándares:
+   - Adherencia a las guías de diseño de iOS o Android.
+   - Uso consistente de patrones de interacción móvil comunes.
+
+5. Prevención de errores:
+   - Teclados contextuales (numérico para teléfonos, email para correos).
+   - Confirmaciones antes de acciones irreversibles.
+
+6. Reconocimiento sobre recuerdo:
+   - Menús de navegación visibles o fácilmente accesibles.
+   - Autocompletado y sugerencias en campos de entrada.
+
+7. Flexibilidad y eficiencia:
+   - Atajos gestuales para usuarios avanzados.
+   - Personalización de la interfaz para tareas frecuentes.
+
+8. Estética y diseño minimalista:
+   - Priorización de contenido esencial para pantallas pequeñas.
+   - Uso eficiente del espacio limitado.
+
+9. Ayuda con errores:
+   - Mensajes de error concisos y orientados a soluciones.
+   - Sugerencias contextuales para corregir entradas incorrectas.
+
+10. Ayuda y documentación:
+    - Tutoriales interactivos incorporados en la app.
+    - Ayuda contextual accesible sin salir de la tarea actual.
