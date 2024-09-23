@@ -10,7 +10,6 @@ Dentro de usabilidad se tomaron en cuenta las siguientes decisiones de diseño:
 Usabilidad en Diseño Web:
 
 1. Visibilidad del estado del sistema:
-   - Barras de progreso para procesos multi-paso.
    - Feedback visual claro para acciones del usuario.
 
 2. Correspondencia con el mundo real:
@@ -19,37 +18,22 @@ Usabilidad en Diseño Web:
 
 3. Control y libertad:
    - Opciones claras para cancelar acciones o salir de áreas.
-   - Historial de navegación accesible y funcional.
 
 4. Consistencia y estándares:
    - Diseño coherente en todas las páginas del sitio.
-   - Uso de convenciones web establecidas (logo en la esquina superior izquierda, menú principal horizontal).
+   - Uso de convenciones web establecidas (logo en la esquina superior izquierda).
 
 5. Prevención de errores:
    - Validación de formularios en tiempo real.
-   - Confirmaciones para acciones irreversibles.
 
 6. Reconocimiento sobre recuerdo:
    - Navegación clara y siempre visible.
-   - Breadcrumbs para sitios con estructura profunda.
 
-7. Flexibilidad y eficiencia:
-   - Atajos de teclado para usuarios avanzados.
-   - Personalización de dashboards o vistas.
-
-8. Estética y diseño minimalista:
+7. Estética y diseño minimalista:
    - Jerarquía visual clara.
    - Uso efectivo del espacio en blanco para mejorar la legibilidad.
 
-9. Ayuda con errores:
-   - Mensajes de error claros con sugerencias de corrección.
-   - Páginas 404 útiles con opciones de navegación.
-
-10. Ayuda y documentación:
-    - Sección de FAQ fácilmente accesible.
-    - Búsqueda en la documentación y ayuda contextual.
-
-**Localización e internacionalización** disponible en todas las páginas:
+8. Localización e internacionalización disponible en todas las páginas:
 El propósito es que al cambiar de lenguaje o de ubicación, se actualicen los formatos de fechas, precios y el idioma a utilizar.
 
 > ![image](https://github.com/user-attachments/assets/c6ac2c2a-948f-45d1-b477-b148985000e4)
