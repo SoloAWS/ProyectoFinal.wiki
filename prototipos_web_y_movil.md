@@ -77,5 +77,5 @@ Para el caso movil, se toma en cuenta el flujo de acciones que un usuario final 
 
 * El diseño móvil está disponible en el siguiente enlace: https://www.figma.com/design/A1MBxaSwFR3Z2HtpSxw8HV/Material-3-Design-Kit-(Community)?node-id=56806-1726&t=bmGDndyhRgH7R6Yh-1
 
-* Vista previa de la navegación entre páginas
+* Vista previa de la navegación entre pantallas
 > ![image](https://github.com/user-attachments/assets/57f2a66e-70f5-4c2b-9f60-931aa022a4f9)
