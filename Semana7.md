@@ -5,7 +5,7 @@
 
 > [Movil - Figma](https://www.figma.com/proto/A1MBxaSwFR3Z2HtpSxw8HV/Material-3-Design-Kit-(Community)?node-id=56840-26112&node-type=canvas&t=J35LxWQ93ByI02kP-1&scaling=min-zoom&content-scaling=fixed&page-id=56806%3A1726&starting-point-node-id=56840%3A26112)
 
-> > Detalle de usabilidad y navegación: [Prototipos Web y Móvil](https://github.com/SoloAWS/ProyectoFinal/wiki/Semana7/prototipos_web_y_movil)
+> > Detalle de usabilidad y navegación: [Prototipos Web y Móvil](https://github.com/SoloAWS/ProyectoFinal/wiki/prototipos_web_y_movil)
 
 ### 2. Experimentos:
 
