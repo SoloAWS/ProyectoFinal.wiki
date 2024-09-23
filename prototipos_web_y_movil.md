@@ -51,41 +51,22 @@ Para el caso movil, se toma en cuenta el flujo de acciones que un usuario final 
 ## Usabilidad
 
 1. Visibilidad del estado del sistema: 
-   - Indicadores claros de carga y progreso adaptados a pantallas pequeñas.
    - Retroalimentación táctil y visual inmediata para acciones del usuario.
 
 2. Correspondencia con el mundo real:
    - Uso de gestos intuitivos (deslizar, pellizcar para zoom).
-   - Iconografía familiar y metáforas visuales adaptadas a contextos móviles.
 
 3. Control y libertad:
    - Opciones de "Deshacer" fácilmente accesibles.
    - Navegación simplificada con botones de "Atrás" prominentes.
 
 4. Consistencia y estándares:
-   - Adherencia a las guías de diseño de iOS o Android.
+   - Adherencia a las guías de diseño de Android.
    - Uso consistente de patrones de interacción móvil comunes.
 
 5. Prevención de errores:
    - Teclados contextuales (numérico para teléfonos, email para correos).
-   - Confirmaciones antes de acciones irreversibles.
 
-6. Reconocimiento sobre recuerdo:
-   - Menús de navegación visibles o fácilmente accesibles.
-   - Autocompletado y sugerencias en campos de entrada.
-
-7. Flexibilidad y eficiencia:
-   - Atajos gestuales para usuarios avanzados.
-   - Personalización de la interfaz para tareas frecuentes.
-
-8. Estética y diseño minimalista:
+7. Estética y diseño minimalista:
    - Priorización de contenido esencial para pantallas pequeñas.
    - Uso eficiente del espacio limitado.
-
-9. Ayuda con errores:
-   - Mensajes de error concisos y orientados a soluciones.
-   - Sugerencias contextuales para corregir entradas incorrectas.
-
-10. Ayuda y documentación:
-    - Tutoriales interactivos incorporados en la app.
-    - Ayuda contextual accesible sin salir de la tarea actual.
