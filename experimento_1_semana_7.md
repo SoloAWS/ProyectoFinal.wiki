@@ -34,3 +34,11 @@ https://youtu.be/3x4c6ppWakg
 
 ![ElastiCache](https://github.com/user-attachments/assets/648ab7b6-e253-4de3-a143-7d663276fe05)
 
+# Pruebas realizadas
+
+>   - [Prueba carga alta incremento moderado](prueba_carga_moderada)
+>   - [Prueba spike](prueba_spike)
+>   - [Prueba soaking](prueba_soaking)
+>   - [Prueba fallo simulado](prueba_fallo)
+>   - [Análsis Consolidado](análsis_consolidado)
+
