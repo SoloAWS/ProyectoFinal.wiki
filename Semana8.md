@@ -21,7 +21,7 @@
 
 > Documentación técnica
 
-> Guía de usuario
+> [Guía de Usuario para ABCalls.pdf](https://github.com/user-attachments/files/17106916/Guia.de.Usuario.para.ABCalls.pdf)
 
 ### 4. Lecciones aprendidas
 > [Lecciones aprendidas](lecciones_aprendidas)
