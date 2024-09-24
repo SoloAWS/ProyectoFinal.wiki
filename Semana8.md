@@ -7,6 +7,8 @@
 
 > [Experimento 02](https://github.com/SoloAWS/ProyectoFinal/wiki/experimento_2_semana_7)
 
+> [Estrategia-pruebas (v4).pdf](https://github.com/user-attachments/files/16913629/Estrategia-pruebas.v4.pdf)
+
 ### 2. Historias de usuario detalladas del Sprint 1 del Proyecto 2
 > [Historias de usuario detalladas del Sprint 1 del Proyecto 2 - Disponible en Jira](https://soloaws.atlassian.net/jira/software/c/projects/CALLS/boards/2/backlog?epics=visible)
 
