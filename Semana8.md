@@ -1,6 +1,6 @@
 # Semana 8 - Entregables
 
-### 1. Documentos Arquitectura Final:
+### 1. Documentos Finales:
 > [Documento Arquitectura](https://github.com/user-attachments/files/16913631/Modelos.de.Arquitectura.y.Diseno.detallado.pdf)
 
 > [Experimento 01](https://github.com/SoloAWS/ProyectoFinal/wiki/experimento_1_semana_7)
