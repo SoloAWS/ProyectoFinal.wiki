@@ -1,7 +1,11 @@
 # Semana 8 - Entregables
 
-### 1. Documento Arquitectura Final:
+### 1. Documentos Arquitectura Final:
 > [Documento Arquitectura](https://github.com/user-attachments/files/16913631/Modelos.de.Arquitectura.y.Diseno.detallado.pdf)
+
+> [Experimento 01](https://github.com/SoloAWS/ProyectoFinal/wiki/experimento_1_semana_7)
+
+> [Experimento 02](https://github.com/SoloAWS/ProyectoFinal/wiki/experimento_2_semana_7)
 
 ### 2. Historias de usuario detalladas del Sprint 1 del Proyecto 2
 > [Historias de usuario detalladas del Sprint 1 del Proyecto 2 - Disponible en Jira](https://soloaws.atlassian.net/jira/software/c/projects/CALLS/boards/2/backlog?epics=visible)
