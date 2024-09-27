@@ -19,7 +19,7 @@
 
 > > Detalle de usabilidad y navegación: [Prototipos Web y Móvil](https://github.com/SoloAWS/ProyectoFinal/wiki/prototipos_web_y_movil)
 
-> [Documentación técnica.pdf](https://github.com/user-attachments/files/17171434/Documentacion.tecnica.pdf)
+> [Documentación técnica.pdf](https://github.com/user-attachments/files/17171440/Documentacion.tecnica.pdf)
 
 > [Guía de Usuario para ABCalls.pdf](https://github.com/user-attachments/files/17106916/Guia.de.Usuario.para.ABCalls.pdf)
 
