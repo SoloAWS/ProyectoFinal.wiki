@@ -36,7 +36,7 @@ ABCalls utiliza una arquitectura de microservicios desplegada en la nube de AWS,
 - ORM: SQLAlchemy
 
 ### 3.2 Frontend
-- Web: Angular 12
+- Web: Angular 18
 - Móvil: Kotlin para Android
 
 ### 3.3 Base de Datos
