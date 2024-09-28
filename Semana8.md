@@ -24,7 +24,7 @@
 > [Guía de Usuario para ABCalls.pdf](https://github.com/user-attachments/files/17106916/Guia.de.Usuario.para.ABCalls.pdf)
 
 ### 4. Lecciones aprendidas
-> [Lecciones aprendidas](lecciones_aprendidas)
+> [Lecciones aprendidas](https://github.com/SoloAWS/ProyectoFinal/wiki/lecciones_aprendidas)
 
 ### 5. Board del proyecto:
 > [Board](https://github.com/orgs/SoloAWS/projects/1)
